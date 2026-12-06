@@ -1,15 +1,19 @@
-import Navbar from "./components/Navbar"
-
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
 
 function App() {
- 
-
   return (
-    <div >
-      <Navbar />
-      <h1 className="text-amber-200 text-3xl">Hello world - Devtinder</h1>
-    </div>
-  )
+    <>
+    <Navbar />
+    <BrowserRouter basename="/">
+      <Routes>
+        <Route path="/login" element={<h1>Login Page</h1>} />
+      </Routes>
+    </BrowserRouter>
+    
+    </>
+    
+  );
 }
 
-export default App
+export default App;
